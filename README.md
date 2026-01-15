@@ -8,7 +8,7 @@ https://healthify-ai-wellness-assistant-4z7lajc9fmzazqn2uqvego.streamlit.app/
 # 🌿 Healthify – AI Wellness Assistant
 
 Live App: https://healthify-ai-wellness-assistant.streamlit.app  
-GitHub Repo: https://github.com/sahana769/Healthify-ai-wellness-assistant
+GitHub Repo: https://github.com/Bharath6868/AI-Wellness-Assistant
 
 ## Overview
 Healthify is a Streamlit-based AI wellness assistant that provides personalized
